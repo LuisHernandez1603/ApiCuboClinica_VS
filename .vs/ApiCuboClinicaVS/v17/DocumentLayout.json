@@ -1,0 +1,278 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|c:\\users\\luisa\\source\\repos\\apicuboclinicavs\\apicuboclinicavs\\controllers\\hechoscitacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\controllers\\hechoscitacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\dto\\citasmensualesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\dto\\citasmensualesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\models\\dimcita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\models\\dimcita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\models\\dwcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\models\\dwcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\dto\\hechoscita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\dto\\hechoscita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\dto\\citasporrecepcionistadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\dto\\citasporrecepcionistadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\dto\\citasporpacientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\dto\\citasporpacientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\dto\\citaspordoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\dto\\citaspordoctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\models\\hechoscita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\models\\hechoscita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\models\\dimrecepcionsita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\models\\dimrecepcionsita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\models\\dimtiempo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\models\\dimtiempo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\models\\dimpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\models\\dimpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\apicuboclinicavs\\models\\dimdoctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{182983B2-6363-43DB-8E2E-E3630DA6B3BA}|ApiCuboClinicaVS\\ApiCuboClinicaVS.csproj|solutionrelative:apicuboclinicavs\\models\\dimdoctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CitasPorPacienteDTO.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\DTO\\CitasPorPacienteDTO.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\DTO\\CitasPorPacienteDTO.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\DTO\\CitasPorPacienteDTO.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\DTO\\CitasPorPacienteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:11:44.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CitasPorRecepcionistaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\DTO\\CitasPorRecepcionistaDTO.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\DTO\\CitasPorRecepcionistaDTO.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\DTO\\CitasPorRecepcionistaDTO.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\DTO\\CitasPorRecepcionistaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:13:33.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DWContext.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\DWContext.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\Models\\DWContext.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\DWContext.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\Models\\DWContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:16:43.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DimCita.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\DimCita.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\Models\\DimCita.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\DimCita.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\Models\\DimCita.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:02:29.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HechosCitaController.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Controllers\\HechosCitaController.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\Controllers\\HechosCitaController.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Controllers\\HechosCitaController.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\Controllers\\HechosCitaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:42:09.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CitasPorDoctorDTO.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\DTO\\CitasPorDoctorDTO.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\DTO\\CitasPorDoctorDTO.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\DTO\\CitasPorDoctorDTO.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\DTO\\CitasPorDoctorDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:12:22.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CitasMensualesDTO.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\DTO\\CitasMensualesDTO.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\DTO\\CitasMensualesDTO.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\DTO\\CitasMensualesDTO.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\DTO\\CitasMensualesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:08:57.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Web.config",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\Web.config",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Web.config",
+              "RelativeToolTip": "ApiCuboClinicaVS\\Web.config",
+              "ViewState": "AgIAADQAAAAAAAAAAAAswFkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-16T17:20:22.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\packages.config",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\packages.config",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\packages.config",
+              "RelativeToolTip": "ApiCuboClinicaVS\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-17T02:56:46.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvxoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:28:58.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HechosCita.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\DTO\\HechosCita.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\DTO\\HechosCita.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\DTO\\HechosCita.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\DTO\\HechosCita.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:14:49.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DimDoctor.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\DimDoctor.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\Models\\DimDoctor.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\DimDoctor.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\Models\\DimDoctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:05:35.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DimPaciente.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\DimPaciente.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\Models\\DimPaciente.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\DimPaciente.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\Models\\DimPaciente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwCMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:56:27.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DimRecepcionsita.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\DimRecepcionsita.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\Models\\DimRecepcionsita.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\DimRecepcionsita.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\Models\\DimRecepcionsita.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowCMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:04:57.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DimTiempo.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\DimTiempo.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\Models\\DimTiempo.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\DimTiempo.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\Models\\DimTiempo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:04:33.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HechosCita.cs",
+              "DocumentMoniker": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\HechosCita.cs",
+              "RelativeDocumentMoniker": "ApiCuboClinicaVS\\Models\\HechosCita.cs",
+              "ToolTip": "C:\\Users\\luisa\\source\\repos\\ApiCuboClinicaVS\\ApiCuboClinicaVS\\Models\\HechosCita.cs",
+              "RelativeToolTip": "ApiCuboClinicaVS\\Models\\HechosCita.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:56:57.125Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
